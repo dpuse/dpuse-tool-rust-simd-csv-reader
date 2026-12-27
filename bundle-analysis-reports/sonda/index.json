@@ -1,30 +1,13 @@
 {
   "metadata": {
     "version": "0.14.0",
-    "generatedAt": "2026-12-27T12:31:09.388Z",
+    "generatedAt": "2026-12-27T15:37:36.471Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
     "brotli": false
   },
   "resources": [
-    {
-      "kind": "filesystem",
-      "name": "../../dpuse-shared/dist/dpuse-shared.es.js",
-      "type": "script",
-      "format": "esm",
-      "uncompressed": 84844
-    },
-    {
-      "kind": "chunk",
-      "name": "../../dpuse-shared/dist/dpuse-shared.es.js",
-      "type": "script",
-      "format": "esm",
-      "uncompressed": 26476,
-      "gzip": 5791,
-      "brotli": 0,
-      "parent": "dist/dpuse-tool-rust-simd-csv-parser.es.js"
-    },
     {
       "kind": "sourcemap",
       "name": "[unassigned]",
@@ -38,8 +21,8 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 3547,
-      "gzip": 147,
+      "uncompressed": 3561,
+      "gzip": 157,
       "brotli": 0,
       "parent": "dist/dpuse-tool-rust-simd-csv-parser.es.js"
     },
@@ -65,8 +48,8 @@
       "kind": "asset",
       "name": "dist/dpuse-tool-rust-simd-csv-parser.es.js",
       "type": "script",
-      "uncompressed": 38588,
-      "gzip": 9063,
+      "uncompressed": 38602,
+      "gzip": 9059,
       "brotli": 0
     },
     {
@@ -82,7 +65,24 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 7627,
-      "gzip": 2701,
+      "gzip": 2697,
+      "brotli": 0,
+      "parent": "dist/dpuse-tool-rust-simd-csv-parser.es.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/@dpuse/dpuse-shared/dist/dpuse-shared.es.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 84844
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/@dpuse/dpuse-shared/dist/dpuse-shared.es.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 26476,
+      "gzip": 5782,
       "brotli": 0,
       "parent": "dist/dpuse-tool-rust-simd-csv-parser.es.js"
     },
@@ -146,6 +146,12 @@
       "name": "@dpuse/dpuse-reader-shared",
       "paths": [
         "node_modules/@dpuse/dpuse-reader-shared"
+      ]
+    },
+    {
+      "name": "@dpuse/dpuse-shared",
+      "paths": [
+        "node_modules/@dpuse/dpuse-shared"
       ]
     }
   ],
