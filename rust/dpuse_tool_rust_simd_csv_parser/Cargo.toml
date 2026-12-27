@@ -1,0 +1,19 @@
+[package]
+name = "dpuse-tool-rust-simd-csv-parser"
+version = "0.1.0"
+edition = "2024"
+authors = ["Data Positioning <info@dpuse.app>"]
+license = "MIT"
+description = "CSV parsing core that reads with simd-csv, with streaming support"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+wasm-bindgen = "0.2"
+# The audit, the conversion and the batches, which every parser shares. The TypeScript that unpacks the batches comes
+# from the same repository through npm, so the two are moved to a new version together.
+dpuse-reader-shared = { git = "https://github.com/dpuse/dpuse-reader-shared", rev = "e3e185b5362adb374f3e707864eb2b1512158378" }
+console_error_panic_hook = "0.1"
+memchr = "2" # Counts the line endings in a chunk, and the quotes in the record a chunk ends in.
+simd-csv = "0.19" # Splits the text into records and values, many bytes at a time.

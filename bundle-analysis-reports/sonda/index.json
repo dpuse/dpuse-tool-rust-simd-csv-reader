@@ -1,0 +1,154 @@
+{
+  "metadata": {
+    "version": "0.14.0",
+    "generatedAt": "2026-12-27T12:31:09.388Z",
+    "integration": "vite",
+    "sources": false,
+    "gzip": true,
+    "brotli": false
+  },
+  "resources": [
+    {
+      "kind": "filesystem",
+      "name": "../../dpuse-shared/dist/dpuse-shared.es.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 84844
+    },
+    {
+      "kind": "chunk",
+      "name": "../../dpuse-shared/dist/dpuse-shared.es.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 26476,
+      "gzip": 5791,
+      "brotli": 0,
+      "parent": "dist/dpuse-tool-rust-simd-csv-parser.es.js"
+    },
+    {
+      "kind": "sourcemap",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 0,
+      "parent": null
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 3547,
+      "gzip": 147,
+      "brotli": 0,
+      "parent": "dist/dpuse-tool-rust-simd-csv-parser.es.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 1197,
+      "gzip": 185,
+      "brotli": 0,
+      "parent": "dist/dpuse_tool_rust_simd_csv_parser-WZjvUHXr.js"
+    },
+    {
+      "kind": "asset",
+      "name": "dist/dpuse_tool_rust_simd_csv_parser-WZjvUHXr.js",
+      "type": "script",
+      "uncompressed": 569211,
+      "gzip": 234970,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/dpuse-tool-rust-simd-csv-parser.es.js",
+      "type": "script",
+      "uncompressed": 38588,
+      "gzip": 9063,
+      "brotli": 0
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/@dpuse/dpuse-reader-shared/dist/rust/index.es.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 9373
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/@dpuse/dpuse-reader-shared/dist/rust/index.es.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 7627,
+      "gzip": 2701,
+      "brotli": 0,
+      "parent": "dist/dpuse-tool-rust-simd-csv-parser.es.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "rust/dpuse_tool_rust_simd_csv_parser/pkg/dpuse_tool_rust_simd_csv_parser.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 592010
+    },
+    {
+      "kind": "chunk",
+      "name": "rust/dpuse_tool_rust_simd_csv_parser/pkg/dpuse_tool_rust_simd_csv_parser.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 568014,
+      "gzip": 234785,
+      "brotli": 0,
+      "parent": "dist/dpuse_tool_rust_simd_csv_parser-WZjvUHXr.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "src/index.ts",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 3128
+    },
+    {
+      "kind": "chunk",
+      "name": "src/index.ts",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 938,
+      "gzip": 424,
+      "brotli": 0,
+      "parent": "dist/dpuse-tool-rust-simd-csv-parser.es.js"
+    }
+  ],
+  "connections": [
+    {
+      "kind": "dynamic-import",
+      "source": "src/index.ts",
+      "target": "rust/dpuse_tool_rust_simd_csv_parser/pkg/dpuse_tool_rust_simd_csv_parser.js",
+      "original": null
+    },
+    {
+      "kind": "entrypoint",
+      "source": "dist/dpuse-tool-rust-simd-csv-parser.es.js",
+      "target": "src/index.ts",
+      "original": null
+    },
+    {
+      "kind": "entrypoint",
+      "source": "dist/dpuse_tool_rust_simd_csv_parser-WZjvUHXr.js",
+      "target": "rust/dpuse_tool_rust_simd_csv_parser/pkg/dpuse_tool_rust_simd_csv_parser.js",
+      "original": null
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "@dpuse/dpuse-reader-shared",
+      "paths": [
+        "node_modules/@dpuse/dpuse-reader-shared"
+      ]
+    }
+  ],
+  "issues": [],
+  "sourcemaps": []
+}

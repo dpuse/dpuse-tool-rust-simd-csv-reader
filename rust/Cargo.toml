@@ -1,0 +1,9 @@
+[workspace]
+members = ["dpuse_tool_rust_simd_csv_parser"]
+resolver = "2"
+
+# Optimises the whole crate and its dependencies as one, which is slower to build but lets the compiler inline across
+# crates, such as 'simd-csv' into the record parser.
+[profile.release]
+codegen-units = 1
+lto = true

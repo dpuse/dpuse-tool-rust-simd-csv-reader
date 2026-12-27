@@ -1,0 +1,8 @@
+{
+    "packages": [
+        "@dpuse/dpuse-reader-shared@1.0.0"
+    ],
+    "external": [
+        "@dpuse/dpuse-shared"
+    ]
+}
