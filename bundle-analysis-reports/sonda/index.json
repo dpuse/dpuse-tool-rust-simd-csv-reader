@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.14.0",
-    "generatedAt": "2026-12-27T17:12:48.279Z",
+    "generatedAt": "2026-12-27T17:23:05.711Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
@@ -31,17 +31,17 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 1197,
+      "uncompressed": 1219,
       "gzip": 185,
       "brotli": 0,
-      "parent": "dist/dpuse_tool_rust_simd_csv_parser-DbH6RkEC.js"
+      "parent": "dist/dpuse_tool_rust_simd_csv_parser-D3kpmGZk.js"
     },
     {
       "kind": "asset",
-      "name": "dist/dpuse_tool_rust_simd_csv_parser-DbH6RkEC.js",
+      "name": "dist/dpuse_tool_rust_simd_csv_parser-D3kpmGZk.js",
       "type": "script",
-      "uncompressed": 569211,
-      "gzip": 234958,
+      "uncompressed": 573266,
+      "gzip": 235856,
       "brotli": 0
     },
     {
@@ -65,7 +65,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 7627,
-      "gzip": 2696,
+      "gzip": 2697,
       "brotli": 0,
       "parent": "dist/dpuse-tool-rust-simd-csv-parser.es.js"
     },
@@ -91,17 +91,17 @@
       "name": "rust/dpuse_tool_rust_simd_csv_parser/pkg/dpuse_tool_rust_simd_csv_parser.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 592010
+      "uncompressed": 596917
     },
     {
       "kind": "chunk",
       "name": "rust/dpuse_tool_rust_simd_csv_parser/pkg/dpuse_tool_rust_simd_csv_parser.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 568014,
-      "gzip": 234773,
+      "uncompressed": 572047,
+      "gzip": 235671,
       "brotli": 0,
-      "parent": "dist/dpuse_tool_rust_simd_csv_parser-DbH6RkEC.js"
+      "parent": "dist/dpuse_tool_rust_simd_csv_parser-D3kpmGZk.js"
     },
     {
       "kind": "filesystem",
@@ -116,7 +116,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 938,
-      "gzip": 426,
+      "gzip": 425,
       "brotli": 0,
       "parent": "dist/dpuse-tool-rust-simd-csv-parser.es.js"
     }
@@ -136,7 +136,7 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/dpuse_tool_rust_simd_csv_parser-DbH6RkEC.js",
+      "source": "dist/dpuse_tool_rust_simd_csv_parser-D3kpmGZk.js",
       "target": "rust/dpuse_tool_rust_simd_csv_parser/pkg/dpuse_tool_rust_simd_csv_parser.js",
       "original": null
     }
