@@ -1,6 +1,6 @@
 {
     "packages": [
-        "@dpuse/dpuse-reader-shared@1.0.101",
+        "@dpuse/dpuse-reader-shared@1.0.102",
         "@dpuse/dpuse-shared@1.0.301",
         "valibot@1.6.0"
     ],

@@ -1,6 +1,6 @@
 {
     "name": "@dpuse/dpuse-tool-rust-simd-csv-parser",
-    "version": "1.0.104",
+    "version": "1.0.105",
     "private": false,
     "description": "CSV parser tool with a Rust/WASM core that reads with simd-csv alone",
     "license": "MIT",
@@ -56,17 +56,18 @@
         "check": "node -e \"import('@dpuse/dpuse-development').then(m => m.checkProject())\"",
         "document": "node -e \"import('@dpuse/dpuse-development').then(m => m.documentProject('BSD-3-Clause;MIT;Unicode-3.0'))\"",
         "format": "node -e \"import('@dpuse/dpuse-development').then(m => m.formatCode())\"",
+        "formatRust": "node -e \"import('@dpuse/dpuse-development').then(m => m.formatRustCode())\"",
         "lint": "node -e \"import('@dpuse/dpuse-development').then(m => m.lintCode())\"",
         "release": "npm run build && npm run document && npm run sync && node -e \"import('@dpuse/dpuse-development').then(m => m.triggerGitHubRelease())\"",
         "sync": "node -e \"import('@dpuse/dpuse-development').then(m => m.syncProjectWithGitHub())\"",
         "test": "node -e \"import('@dpuse/dpuse-development').then(m => m.testProject())\""
     },
     "dependencies": {
-        "@dpuse/dpuse-reader-shared": "^1.0.101",
+        "@dpuse/dpuse-reader-shared": "^1.0.102",
         "@dpuse/dpuse-shared": "^1.0.301"
     },
     "devDependencies": {
-        "@dpuse/dpuse-development": "^1.1.131",
+        "@dpuse/dpuse-development": "^1.1.133",
         "@dpuse/eslint-config-dpuse": "^1.1.112",
         "@types/node": "^26.6.12",
         "@types/trusted-types": "^2.0.7",
