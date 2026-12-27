@@ -27,7 +27,7 @@ dependencies = [
 [[package]]
 name = "dpuse-reader-shared"
 version = "0.1.0"
-source = "git+https://github.com/dpuse/dpuse-reader-shared?tag=v1.0.101#47029638341283ed2afe2831ff4601a9bd27be3a"
+source = "git+https://github.com/dpuse/dpuse-reader-shared?branch=main#47029638341283ed2afe2831ff4601a9bd27be3a"
 dependencies = [
  "rustc-hash",
  "serde",
