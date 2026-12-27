@@ -1,5 +1,5 @@
 {
-  "version": "1.0.101",
+  "version": "1.0.102",
   "name": "@dpuse/dpuse-tool-rust-simd-csv-parser",
   "dependencies": {
     "@dpuse/dpuse-development": {
@@ -125,7 +125,7 @@
           }
         },
         "@dpuse/dpuse-shared": {
-          "version": "1.0.300"
+          "version": "1.0.301"
         },
         "npm-check-updates": {
           "version": "23.1.1",
@@ -201,18 +201,18 @@
       }
     },
     "@dpuse/dpuse-reader-shared": {
-      "version": "1.0.2",
-      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-reader-shared/-/dpuse-reader-shared-1.0.2.tgz",
+      "version": "1.0.101",
+      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-reader-shared/-/dpuse-reader-shared-1.0.101.tgz",
       "overridden": false,
       "dependencies": {
         "@dpuse/dpuse-shared": {
-          "version": "1.0.300"
+          "version": "1.0.301"
         }
       }
     },
     "@dpuse/dpuse-shared": {
-      "version": "1.0.300",
-      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-shared/-/dpuse-shared-1.0.300.tgz",
+      "version": "1.0.301",
+      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-shared/-/dpuse-shared-1.0.301.tgz",
       "overridden": false,
       "dependencies": {
         "file-type": {
