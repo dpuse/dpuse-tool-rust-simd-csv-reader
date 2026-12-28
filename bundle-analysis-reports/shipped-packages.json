@@ -1,7 +1,7 @@
 {
     "packages": [
-        "@dpuse/dpuse-reader-shared@1.0.102",
-        "@dpuse/dpuse-shared@1.0.301",
+        "@dpuse/dpuse-reader-shared@1.0.104",
+        "@dpuse/dpuse-shared@1.0.302",
         "valibot@1.6.0"
     ],
     "external": [

@@ -130,6 +130,12 @@ impl RecordParser {
         self.counts.byte_count
     }
 
+    /// Always 0, because this parser leaves no line out as a comment. Every parser's summary carries the count.
+    #[wasm_bindgen(getter, js_name = commentLineCount)]
+    pub fn comment_line_count(&self) -> u32 {
+        self.counts.comment_line_count
+    }
+
     #[wasm_bindgen(getter, js_name = lineCount)]
     pub fn line_count(&self) -> u32 {
         self.counts.line_count
