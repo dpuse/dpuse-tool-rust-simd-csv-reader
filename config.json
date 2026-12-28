@@ -1,7 +1,7 @@
 {
-    "id": "dpuse-tool-rust-simd-csv-parser",
+    "id": "dpuse-tool-rust-simd-csv-reader",
     "label": {
-        "en": "Rust SIMD CSV Parser"
+        "en": "Rust SIMD CSV Reader"
     },
     "description": {
         "en": "..."

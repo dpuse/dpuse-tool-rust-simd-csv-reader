@@ -36,7 +36,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "dpuse-tool-rust-simd-csv-parser"
+name = "dpuse-tool-rust-simd-csv-reader"
 version = "0.1.0"
 dependencies = [
  "console_error_panic_hook",

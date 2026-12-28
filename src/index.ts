@@ -5,7 +5,7 @@ import type { AuditStreamOptions, ConvertedRecordsChunk, ConvertStreamOptions, P
 import type { ParsePreviewResult, ParserInterface, ParseStreamOptions, ParseStreamSummary, StreamAudit, ToolConfig } from '@dpuse/dpuse-shared';
 
 // ── Local Framework
-import type * as RustModule from '../rust/dpuse_tool_rust_simd_csv_parser/pkg/dpuse_tool_rust_simd_csv_parser.js';
+import type * as RustModule from '../rust/dpuse_tool_rust_simd_csv_reader/pkg/dpuse_tool_rust_simd_csv_reader.js';
 
 // ── Types ────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
@@ -93,7 +93,7 @@ async function loadRustCore(): Promise<RustCore> {
 // The WebAssembly loads once, on first use; the promise is kept so callers that arrive together share one load.
 async function loadRustBindings(): Promise<RustBindings> {
     state.rustBindingsPromise ??= (async () => {
-        const module = await import('../rust/dpuse_tool_rust_simd_csv_parser/pkg/dpuse_tool_rust_simd_csv_parser.js');
+        const module = await import('../rust/dpuse_tool_rust_simd_csv_reader/pkg/dpuse_tool_rust_simd_csv_reader.js');
         await module.default();
         return module;
     })();

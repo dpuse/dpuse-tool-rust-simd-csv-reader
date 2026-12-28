@@ -1,5 +1,5 @@
 [workspace]
-members = ["dpuse_tool_rust_simd_csv_parser"]
+members = ["dpuse_tool_rust_simd_csv_reader"]
 resolver = "2"
 
 # Optimises the whole crate and its dependencies as one, which is slower to build but lets the compiler inline across

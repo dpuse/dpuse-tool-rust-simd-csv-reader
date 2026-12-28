@@ -10,14 +10,14 @@ import type { ConvertStreamOptions, ParsedRecord, ParsePreviewResult, ParseStrea
 import type { StoreValue, StreamAudit, ToolConfig } from '@dpuse/dpuse-shared';
 
 // ── Local Framework
-import * as rustBindings from '../rust/dpuse_tool_rust_simd_csv_parser/pkg/dpuse_tool_rust_simd_csv_parser.js';
+import * as rustBindings from '../rust/dpuse_tool_rust_simd_csv_reader/pkg/dpuse_tool_rust_simd_csv_reader.js';
 import config from '~/config.json';
 import { Tool } from '@/index';
 
 // ── Mocks ────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
 // The Rust core runs as it is, with a spy on each of its exports, so a test can count how often it was loaded.
-vi.mock('../rust/dpuse_tool_rust_simd_csv_parser/pkg/dpuse_tool_rust_simd_csv_parser.js', { spy: true });
+vi.mock('../rust/dpuse_tool_rust_simd_csv_reader/pkg/dpuse_tool_rust_simd_csv_reader.js', { spy: true });
 
 // ── Constants ────────────────────────────────────────────────────────────────────────────────────────────────────────
 
@@ -46,7 +46,7 @@ const TOOL_CONFIGS: ToolConfig[] = [
 
 // The Rust core's loader fetches the '.wasm' file beside it, which Node cannot do for a file URL, so fetch is stubbed to
 // read it from disk. 'npm run build:wasm' builds it first.
-const WASM_URL = new URL('../rust/dpuse_tool_rust_simd_csv_parser/pkg/dpuse_tool_rust_simd_csv_parser_bg.wasm', import.meta.url);
+const WASM_URL = new URL('../rust/dpuse_tool_rust_simd_csv_reader/pkg/dpuse_tool_rust_simd_csv_reader_bg.wasm', import.meta.url);
 
 const PARSE_STREAM_OPTIONS: ParseStreamOptions = {
     abortSignal: new AbortController().signal,

@@ -1,5 +1,5 @@
 {
-    "name": "@dpuse/dpuse-tool-rust-simd-csv-parser",
+    "name": "@dpuse/dpuse-tool-rust-simd-csv-reader",
     "version": "1.0.107",
     "private": false,
     "description": "CSV parser tool with a Rust/WASM core that reads with simd-csv alone",
@@ -9,18 +9,18 @@
     "sideEffects": false,
     "homepage": "https://www.dpuse.app",
     "bugs": {
-        "url": "https://github.com/dpuse/dpuse-tool-rust-simd-csv-parser/issues"
+        "url": "https://github.com/dpuse/dpuse-tool-rust-simd-csv-reader/issues"
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/dpuse/dpuse-tool-rust-simd-csv-parser.git"
+        "url": "git+https://github.com/dpuse/dpuse-tool-rust-simd-csv-reader.git"
     },
-    "module": "./dist/dpuse-tool-rust-simd-csv-parser.es.js",
+    "module": "./dist/dpuse-tool-rust-simd-csv-reader.es.js",
     "types": "./dist/types/src/index.d.ts",
     "exports": {
         ".": {
             "types": "./dist/types/src/index.d.ts",
-            "import": "./dist/dpuse-tool-rust-simd-csv-parser.es.js"
+            "import": "./dist/dpuse-tool-rust-simd-csv-reader.es.js"
         }
     },
     "files": [
@@ -52,7 +52,7 @@
     "scripts": {
         "audit": "node -e \"import('@dpuse/dpuse-development').then(m => m.auditDependencies())\"",
         "build": "node -e \"import('@dpuse/dpuse-development').then(m => m.buildProject())\"",
-        "build:wasm": "wasm-pack build rust/dpuse_tool_rust_simd_csv_parser --target web --release",
+        "build:wasm": "wasm-pack build rust/dpuse_tool_rust_simd_csv_reader --target web --release",
         "check": "node -e \"import('@dpuse/dpuse-development').then(m => m.checkProject())\"",
         "document": "node -e \"import('@dpuse/dpuse-development').then(m => m.documentProject('BSD-3-Clause;MIT;Unicode-3.0'))\"",
         "format": "node -e \"import('@dpuse/dpuse-development').then(m => m.formatCode())\"",
