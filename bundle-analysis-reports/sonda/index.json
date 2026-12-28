@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.15.0",
-    "generatedAt": "2026-12-28T12:37:37.209Z",
+    "generatedAt": "2026-12-28T14:20:43.739Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
@@ -34,11 +34,11 @@
       "uncompressed": 1231,
       "gzip": 183,
       "brotli": 0,
-      "parent": "dist/dpuse_tool_rust_simd_csv_reader-sQdy9vXl.js"
+      "parent": "dist/dpuse_tool_rust_simd_csv_reader-BP5WIH9P.js"
     },
     {
       "kind": "asset",
-      "name": "dist/dpuse_tool_rust_simd_csv_reader-sQdy9vXl.js",
+      "name": "dist/dpuse_tool_rust_simd_csv_reader-BP5WIH9P.js",
       "type": "script",
       "uncompressed": 574353,
       "gzip": 235980,
@@ -49,7 +49,7 @@
       "name": "dist/dpuse-tool-rust-simd-csv-reader.es.js",
       "type": "script",
       "uncompressed": 39615,
-      "gzip": 9403,
+      "gzip": 9406,
       "brotli": 0
     },
     {
@@ -101,7 +101,7 @@
       "uncompressed": 573122,
       "gzip": 235797,
       "brotli": 0,
-      "parent": "dist/dpuse_tool_rust_simd_csv_reader-sQdy9vXl.js"
+      "parent": "dist/dpuse_tool_rust_simd_csv_reader-BP5WIH9P.js"
     },
     {
       "kind": "filesystem",
@@ -116,7 +116,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 939,
-      "gzip": 422,
+      "gzip": 425,
       "brotli": 0,
       "parent": "dist/dpuse-tool-rust-simd-csv-reader.es.js"
     }
@@ -136,7 +136,7 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/dpuse_tool_rust_simd_csv_reader-sQdy9vXl.js",
+      "source": "dist/dpuse_tool_rust_simd_csv_reader-BP5WIH9P.js",
       "target": "rust/dpuse_tool_rust_simd_csv_reader/pkg/dpuse_tool_rust_simd_csv_reader.js",
       "original": null
     }

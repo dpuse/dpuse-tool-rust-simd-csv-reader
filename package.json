@@ -1,6 +1,6 @@
 {
     "name": "@dpuse/dpuse-tool-rust-simd-csv-reader",
-    "version": "1.0.108",
+    "version": "1.0.109",
     "private": false,
     "description": "CSV parser tool with a Rust/WASM core that reads with simd-csv alone",
     "license": "MIT",
