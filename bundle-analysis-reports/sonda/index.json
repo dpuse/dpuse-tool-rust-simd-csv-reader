@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.15.0",
-    "generatedAt": "2026-12-28T10:18:25.176Z",
+    "generatedAt": "2026-12-28T12:37:37.209Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
@@ -32,16 +32,16 @@
       "type": "other",
       "format": "other",
       "uncompressed": 1231,
-      "gzip": 185,
+      "gzip": 183,
       "brotli": 0,
-      "parent": "dist/dpuse_tool_rust_simd_csv_reader-0dSP4cvy.js"
+      "parent": "dist/dpuse_tool_rust_simd_csv_reader-sQdy9vXl.js"
     },
     {
       "kind": "asset",
-      "name": "dist/dpuse_tool_rust_simd_csv_reader-0dSP4cvy.js",
+      "name": "dist/dpuse_tool_rust_simd_csv_reader-sQdy9vXl.js",
       "type": "script",
       "uncompressed": 574353,
-      "gzip": 235979,
+      "gzip": 235980,
       "brotli": 0
     },
     {
@@ -49,7 +49,7 @@
       "name": "dist/dpuse-tool-rust-simd-csv-reader.es.js",
       "type": "script",
       "uncompressed": 39615,
-      "gzip": 9405,
+      "gzip": 9403,
       "brotli": 0
     },
     {
@@ -65,7 +65,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 8146,
-      "gzip": 2856,
+      "gzip": 2855,
       "brotli": 0,
       "parent": "dist/dpuse-tool-rust-simd-csv-reader.es.js"
     },
@@ -82,7 +82,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 26936,
-      "gzip": 5971,
+      "gzip": 5969,
       "brotli": 0,
       "parent": "dist/dpuse-tool-rust-simd-csv-reader.es.js"
     },
@@ -99,9 +99,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 573122,
-      "gzip": 235794,
+      "gzip": 235797,
       "brotli": 0,
-      "parent": "dist/dpuse_tool_rust_simd_csv_reader-0dSP4cvy.js"
+      "parent": "dist/dpuse_tool_rust_simd_csv_reader-sQdy9vXl.js"
     },
     {
       "kind": "filesystem",
@@ -116,7 +116,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 939,
-      "gzip": 421,
+      "gzip": 422,
       "brotli": 0,
       "parent": "dist/dpuse-tool-rust-simd-csv-reader.es.js"
     }
@@ -136,7 +136,7 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/dpuse_tool_rust_simd_csv_reader-0dSP4cvy.js",
+      "source": "dist/dpuse_tool_rust_simd_csv_reader-sQdy9vXl.js",
       "target": "rust/dpuse_tool_rust_simd_csv_reader/pkg/dpuse_tool_rust_simd_csv_reader.js",
       "original": null
     }
